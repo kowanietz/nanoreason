@@ -164,6 +164,11 @@ env -u UV_PROJECT_ENVIRONMENT uv run --project "$OLMES_PROJECT" --frozen --offli
   python "$NANOREASON_REPO/scripts/check_benchmarks.py"
 ```
 
+## Acknowledgement
+
+We gratefully acknowledge the computing time granted by the John von Neumann Institute for Computing ([NIC](https://www.john-von-neumann-institut.de/)) and provided on the supercomputer JURECA at Jülich Supercomputing Centre ([JSC](https://www.fz-juelich.de/en/jsc)).
+
+
 ## Licensing and third-party code
 
 NanoReason code is licensed under [Apache-2.0](LICENSE), copyright 2026 Ben Kowanietz.
